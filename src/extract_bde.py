@@ -19,18 +19,21 @@ SERIES_BDE = {
         "descripcion": "Euríbor a un año (media mensual)",
         "unidad": "% anual",
         "rango": (-1.0, 10.0),
+        "max_dias": 100,
     },
     "deuda_pib_es": {
         "clave": "DTNPDE2010_P0000P_PS_APU",
         "descripcion": "Deuda de las Administraciones Públicas según el PDE (% del PIB)",
         "unidad": "% del PIB",
         "rango": (0.0, 200.0),
+        "max_dias": 300,
     },
     "deficit_pib_es": {
         "clave": "DTNSEC2010_S0000P_APU_SUMAMOVIL",
         "descripcion": "Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",
         "unidad": "% del PIB",
         "rango": (-20.0, 20.0),
+        "max_dias": 300,
     },
 }
 

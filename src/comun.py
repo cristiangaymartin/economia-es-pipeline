@@ -19,6 +19,11 @@ CARPETA_PROCESSED = RAIZ / "data" / "processed"
 
 FECHA_INICIO = "2015-01-01"
 
+# Avisos de "frescura": series que han dejado de actualizarse.
+# No paran el programa (los datos se guardan), pero run_all.py los muestra
+# al final y termina con error para que nos enteremos.
+AVISOS = []
+
 # Columnas del formato común, en este orden
 COLUMNAS = [
     "fecha", "serie_id", "valor", "unidad", "descripcion",
@@ -67,6 +72,22 @@ def validar(tabla: pd.DataFrame, serie_id: str, rango: tuple) -> None:
         raise ValueError(f"{serie_id}: " + "; ".join(problemas))
 
 
+def comprobar_frescura(tabla: pd.DataFrame, serie_id: str, max_dias) -> None:
+    """
+    Detecta series "muertas": las que la fuente ha dejado de actualizar
+    (por ejemplo, por un cambio de base o de código). Sin esta comprobación,
+    el pipeline seguiría funcionando con datos viejos sin avisar.
+    """
+    if max_dias is None:  # series que solo cambian a veces (p. ej. tipos del BCE)
+        return
+    dias = (pd.Timestamp.now() - tabla["fecha"].max()).days
+    if dias > max_dias:
+        aviso = (f"{serie_id}: el último dato tiene {dias} días "
+                 f"(máximo esperado: {max_dias}). ¿Ha cambiado el código de la serie?")
+        print(f"  AVISO DE FRESCURA: {aviso}")
+        AVISOS.append(aviso)
+
+
 def resumen(tabla: pd.DataFrame, serie_id: str) -> None:
     """Imprime una línea de control con el último dato, para compararlo con la web oficial."""
     ultimo = tabla.iloc[-1]
@@ -89,6 +110,7 @@ def procesar_catalogo(catalogo: dict, descargar, fuente: str) -> pd.DataFrame:
         fechas, valores = descargar(info)
         tabla = construir_tabla(fechas, valores, serie_id, info, fuente)
         validar(tabla, serie_id, info["rango"])
+        comprobar_frescura(tabla, serie_id, info.get("max_dias"))
         resumen(tabla, serie_id)
         tablas.append(tabla)
     return pd.concat(tablas, ignore_index=True)

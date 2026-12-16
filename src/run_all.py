@@ -15,7 +15,7 @@ import extract_bce
 import extract_bde
 import extract_eurostat
 import extract_ine
-from comun import CARPETA_PROCESSED, CARPETA_RAW, guardar
+from comun import AVISOS, CARPETA_PROCESSED, CARPETA_RAW, guardar
 
 FUENTES = {
     "bce": extract_bce,
@@ -42,8 +42,14 @@ def main() -> int:
         todo = pd.concat(tablas, ignore_index=True).sort_values(["serie_id", "fecha"])
         guardar(todo, CARPETA_PROCESSED / "series.csv")
 
+    if AVISOS:
+        print("\nAVISOS DE FRESCURA (los datos se han guardado, pero revisa estas series):")
+        for aviso in AVISOS:
+            print(f"  - {aviso}")
     if errores:
         print(f"\nTerminado CON ERRORES en: {', '.join(errores)}")
+        return 1
+    if AVISOS:
         return 1
     print("\nTerminado sin errores.")
     return 0

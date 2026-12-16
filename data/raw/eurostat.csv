@@ -1,189 +1,189 @@
 fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen,fecha_descarga
-2015-01-01,paro_es,23.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2015-02-01,paro_es,23.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2015-03-01,paro_es,22.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2015-04-01,paro_es,22.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2015-05-01,paro_es,22.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2015-06-01,paro_es,22.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2015-07-01,paro_es,21.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2015-08-01,paro_es,21.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2015-09-01,paro_es,21.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2015-10-01,paro_es,21.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2015-11-01,paro_es,20.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2015-12-01,paro_es,20.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2016-01-01,paro_es,20.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2016-02-01,paro_es,20.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2016-03-01,paro_es,20.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2016-04-01,paro_es,20.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2016-05-01,paro_es,20.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2016-06-01,paro_es,19.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2016-07-01,paro_es,19.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2016-08-01,paro_es,19.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2016-09-01,paro_es,19.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2016-10-01,paro_es,18.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2016-11-01,paro_es,18.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2016-12-01,paro_es,18.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2017-01-01,paro_es,18.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2017-02-01,paro_es,18.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2017-03-01,paro_es,18.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2017-04-01,paro_es,17.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2017-05-01,paro_es,17.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2017-06-01,paro_es,17.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2017-07-01,paro_es,16.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2017-08-01,paro_es,16.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2017-09-01,paro_es,16.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2017-10-01,paro_es,16.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2017-11-01,paro_es,16.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2017-12-01,paro_es,16.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2018-01-01,paro_es,16.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2018-02-01,paro_es,16.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2018-03-01,paro_es,15.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2018-04-01,paro_es,15.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2018-05-01,paro_es,15.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2018-06-01,paro_es,15.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2018-07-01,paro_es,15.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2018-08-01,paro_es,14.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2018-09-01,paro_es,14.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2018-10-01,paro_es,14.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2018-11-01,paro_es,14.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2018-12-01,paro_es,14.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2019-01-01,paro_es,14.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2019-02-01,paro_es,14.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2019-03-01,paro_es,14.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2019-04-01,paro_es,14.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2019-05-01,paro_es,14.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2019-06-01,paro_es,14.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2019-07-01,paro_es,14.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2019-08-01,paro_es,14.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2019-09-01,paro_es,14.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2019-10-01,paro_es,14.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2019-11-01,paro_es,13.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2019-12-01,paro_es,13.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2020-01-01,paro_es,13.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2020-02-01,paro_es,13.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2020-03-01,paro_es,14.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2020-04-01,paro_es,15.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2020-05-01,paro_es,15.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2020-06-01,paro_es,16.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2020-07-01,paro_es,16.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2020-08-01,paro_es,16.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2020-09-01,paro_es,16.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2020-10-01,paro_es,16.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2020-11-01,paro_es,16.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2020-12-01,paro_es,16.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2021-01-01,paro_es,15.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2021-02-01,paro_es,15.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2021-03-01,paro_es,15.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2021-04-01,paro_es,15.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2021-05-01,paro_es,15.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2021-06-01,paro_es,15.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2021-07-01,paro_es,15.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2021-08-01,paro_es,14.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2021-09-01,paro_es,14.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2021-10-01,paro_es,13.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2021-11-01,paro_es,13.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2021-12-01,paro_es,13.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2022-01-01,paro_es,13.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2022-02-01,paro_es,13.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2022-03-01,paro_es,13.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2022-04-01,paro_es,13.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2022-05-01,paro_es,12.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2022-06-01,paro_es,12.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2022-07-01,paro_es,12.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2022-08-01,paro_es,12.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2022-09-01,paro_es,12.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2022-10-01,paro_es,13.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2022-11-01,paro_es,13.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2022-12-01,paro_es,13.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2023-01-01,paro_es,13.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2023-02-01,paro_es,12.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2023-03-01,paro_es,12.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2023-04-01,paro_es,12.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2023-05-01,paro_es,12.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2023-06-01,paro_es,11.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2023-07-01,paro_es,12.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2023-08-01,paro_es,12.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2023-09-01,paro_es,12.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2023-10-01,paro_es,12.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2023-11-01,paro_es,12.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2023-12-01,paro_es,11.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2024-01-01,paro_es,11.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2024-02-01,paro_es,11.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2024-03-01,paro_es,11.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2024-04-01,paro_es,11.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2024-05-01,paro_es,11.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2024-06-01,paro_es,11.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2024-07-01,paro_es,11.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2024-08-01,paro_es,11.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2024-09-01,paro_es,11.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2024-10-01,paro_es,10.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2024-11-01,paro_es,10.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2024-12-01,paro_es,10.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2025-01-01,paro_es,10.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2025-02-01,paro_es,10.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2025-03-01,paro_es,10.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2025-04-01,paro_es,10.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2025-05-01,paro_es,10.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2025-06-01,paro_es,10.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2025-07-01,paro_es,10.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2025-08-01,paro_es,10.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2025-09-01,paro_es,10.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2025-10-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2025-11-01,paro_es,10.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2025-12-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2026-01-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2026-02-01,paro_es,10.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2026-03-01,paro_es,10.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2026-04-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2026-05-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2026-06-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2026-07-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2026-08-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2026-09-01,paro_es,10.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2026-10-01,paro_es,10.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:06:17Z
-2015-01-01,vivienda_precio_es,1.6,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2015-04-01,vivienda_precio_es,4.0,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2015-07-01,vivienda_precio_es,4.5,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2015-10-01,vivienda_precio_es,4.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2016-01-01,vivienda_precio_es,6.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2016-04-01,vivienda_precio_es,3.9,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2016-07-01,vivienda_precio_es,4.0,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2016-10-01,vivienda_precio_es,4.4,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2017-01-01,vivienda_precio_es,5.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2017-04-01,vivienda_precio_es,5.6,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2017-07-01,vivienda_precio_es,6.6,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2017-10-01,vivienda_precio_es,7.2,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2018-01-01,vivienda_precio_es,6.2,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2018-04-01,vivienda_precio_es,6.8,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2018-07-01,vivienda_precio_es,7.2,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2018-10-01,vivienda_precio_es,6.7,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2019-01-01,vivienda_precio_es,6.9,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2019-04-01,vivienda_precio_es,5.4,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2019-07-01,vivienda_precio_es,4.8,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2019-10-01,vivienda_precio_es,3.7,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2020-01-01,vivienda_precio_es,3.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2020-04-01,vivienda_precio_es,2.2,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2020-07-01,vivienda_precio_es,1.8,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2020-10-01,vivienda_precio_es,1.7,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2021-01-01,vivienda_precio_es,0.9,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2021-04-01,vivienda_precio_es,3.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2021-07-01,vivienda_precio_es,4.2,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2021-10-01,vivienda_precio_es,6.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2022-01-01,vivienda_precio_es,8.5,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2022-04-01,vivienda_precio_es,8.1,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2022-07-01,vivienda_precio_es,7.6,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2022-10-01,vivienda_precio_es,5.5,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2023-01-01,vivienda_precio_es,3.5,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2023-04-01,vivienda_precio_es,3.7,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2023-07-01,vivienda_precio_es,4.5,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2023-10-01,vivienda_precio_es,4.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2024-01-01,vivienda_precio_es,6.4,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2024-04-01,vivienda_precio_es,7.9,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2024-07-01,vivienda_precio_es,8.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2024-10-01,vivienda_precio_es,11.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2025-01-01,vivienda_precio_es,12.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2025-04-01,vivienda_precio_es,12.8,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2025-07-01,vivienda_precio_es,12.8,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2025-10-01,vivienda_precio_es,12.9,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2026-01-01,vivienda_precio_es,12.8,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
-2026-04-01,vivienda_precio_es,12.1,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:06:17Z
+2015-01-01,paro_es,23.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2015-02-01,paro_es,23.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2015-03-01,paro_es,22.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2015-04-01,paro_es,22.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2015-05-01,paro_es,22.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2015-06-01,paro_es,22.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2015-07-01,paro_es,21.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2015-08-01,paro_es,21.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2015-09-01,paro_es,21.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2015-10-01,paro_es,21.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2015-11-01,paro_es,20.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2015-12-01,paro_es,20.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2016-01-01,paro_es,20.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2016-02-01,paro_es,20.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2016-03-01,paro_es,20.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2016-04-01,paro_es,20.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2016-05-01,paro_es,20.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2016-06-01,paro_es,19.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2016-07-01,paro_es,19.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2016-08-01,paro_es,19.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2016-09-01,paro_es,19.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2016-10-01,paro_es,18.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2016-11-01,paro_es,18.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2016-12-01,paro_es,18.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2017-01-01,paro_es,18.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2017-02-01,paro_es,18.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2017-03-01,paro_es,18.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2017-04-01,paro_es,17.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2017-05-01,paro_es,17.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2017-06-01,paro_es,17.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2017-07-01,paro_es,16.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2017-08-01,paro_es,16.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2017-09-01,paro_es,16.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2017-10-01,paro_es,16.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2017-11-01,paro_es,16.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2017-12-01,paro_es,16.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2018-01-01,paro_es,16.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2018-02-01,paro_es,16.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2018-03-01,paro_es,15.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2018-04-01,paro_es,15.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2018-05-01,paro_es,15.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2018-06-01,paro_es,15.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2018-07-01,paro_es,15.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2018-08-01,paro_es,14.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2018-09-01,paro_es,14.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2018-10-01,paro_es,14.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2018-11-01,paro_es,14.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2018-12-01,paro_es,14.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2019-01-01,paro_es,14.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2019-02-01,paro_es,14.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2019-03-01,paro_es,14.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2019-04-01,paro_es,14.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2019-05-01,paro_es,14.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2019-06-01,paro_es,14.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2019-07-01,paro_es,14.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2019-08-01,paro_es,14.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2019-09-01,paro_es,14.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2019-10-01,paro_es,14.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2019-11-01,paro_es,13.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2019-12-01,paro_es,13.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2020-01-01,paro_es,13.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2020-02-01,paro_es,13.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2020-03-01,paro_es,14.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2020-04-01,paro_es,15.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2020-05-01,paro_es,15.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2020-06-01,paro_es,16.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2020-07-01,paro_es,16.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2020-08-01,paro_es,16.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2020-09-01,paro_es,16.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2020-10-01,paro_es,16.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2020-11-01,paro_es,16.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2020-12-01,paro_es,16.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2021-01-01,paro_es,15.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2021-02-01,paro_es,15.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2021-03-01,paro_es,15.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2021-04-01,paro_es,15.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2021-05-01,paro_es,15.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2021-06-01,paro_es,15.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2021-07-01,paro_es,15.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2021-08-01,paro_es,14.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2021-09-01,paro_es,14.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2021-10-01,paro_es,13.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2021-11-01,paro_es,13.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2021-12-01,paro_es,13.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2022-01-01,paro_es,13.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2022-02-01,paro_es,13.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2022-03-01,paro_es,13.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2022-04-01,paro_es,13.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2022-05-01,paro_es,12.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2022-06-01,paro_es,12.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2022-07-01,paro_es,12.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2022-08-01,paro_es,12.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2022-09-01,paro_es,12.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2022-10-01,paro_es,13.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2022-11-01,paro_es,13.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2022-12-01,paro_es,13.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2023-01-01,paro_es,13.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2023-02-01,paro_es,12.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2023-03-01,paro_es,12.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2023-04-01,paro_es,12.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2023-05-01,paro_es,12.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2023-06-01,paro_es,11.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2023-07-01,paro_es,12.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2023-08-01,paro_es,12.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2023-09-01,paro_es,12.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2023-10-01,paro_es,12.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2023-11-01,paro_es,12.0,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2023-12-01,paro_es,11.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2024-01-01,paro_es,11.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2024-02-01,paro_es,11.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2024-03-01,paro_es,11.7,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2024-04-01,paro_es,11.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2024-05-01,paro_es,11.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2024-06-01,paro_es,11.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2024-07-01,paro_es,11.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2024-08-01,paro_es,11.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2024-09-01,paro_es,11.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2024-10-01,paro_es,10.9,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2024-11-01,paro_es,10.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2024-12-01,paro_es,10.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2025-01-01,paro_es,10.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2025-02-01,paro_es,10.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2025-03-01,paro_es,10.8,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2025-04-01,paro_es,10.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2025-05-01,paro_es,10.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2025-06-01,paro_es,10.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2025-07-01,paro_es,10.6,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2025-08-01,paro_es,10.5,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2025-09-01,paro_es,10.4,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2025-10-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2025-11-01,paro_es,10.1,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2025-12-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2026-01-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2026-02-01,paro_es,10.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2026-03-01,paro_es,10.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2026-04-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2026-05-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2026-06-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2026-07-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2026-08-01,paro_es,10.2,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2026-09-01,paro_es,10.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2026-10-01,paro_es,10.3,% población activa,"Tasa de paro en España (mensual, desestacionalizada)",Eurostat,une_rt_m,2026-12-16T20:12:14Z
+2015-01-01,vivienda_precio_es,1.6,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2015-04-01,vivienda_precio_es,4.0,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2015-07-01,vivienda_precio_es,4.5,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2015-10-01,vivienda_precio_es,4.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2016-01-01,vivienda_precio_es,6.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2016-04-01,vivienda_precio_es,3.9,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2016-07-01,vivienda_precio_es,4.0,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2016-10-01,vivienda_precio_es,4.4,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2017-01-01,vivienda_precio_es,5.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2017-04-01,vivienda_precio_es,5.6,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2017-07-01,vivienda_precio_es,6.6,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2017-10-01,vivienda_precio_es,7.2,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2018-01-01,vivienda_precio_es,6.2,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2018-04-01,vivienda_precio_es,6.8,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2018-07-01,vivienda_precio_es,7.2,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2018-10-01,vivienda_precio_es,6.7,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2019-01-01,vivienda_precio_es,6.9,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2019-04-01,vivienda_precio_es,5.4,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2019-07-01,vivienda_precio_es,4.8,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2019-10-01,vivienda_precio_es,3.7,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2020-01-01,vivienda_precio_es,3.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2020-04-01,vivienda_precio_es,2.2,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2020-07-01,vivienda_precio_es,1.8,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2020-10-01,vivienda_precio_es,1.7,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2021-01-01,vivienda_precio_es,0.9,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2021-04-01,vivienda_precio_es,3.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2021-07-01,vivienda_precio_es,4.2,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2021-10-01,vivienda_precio_es,6.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2022-01-01,vivienda_precio_es,8.5,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2022-04-01,vivienda_precio_es,8.1,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2022-07-01,vivienda_precio_es,7.6,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2022-10-01,vivienda_precio_es,5.5,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2023-01-01,vivienda_precio_es,3.5,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2023-04-01,vivienda_precio_es,3.7,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2023-07-01,vivienda_precio_es,4.5,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2023-10-01,vivienda_precio_es,4.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2024-01-01,vivienda_precio_es,6.4,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2024-04-01,vivienda_precio_es,7.9,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2024-07-01,vivienda_precio_es,8.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2024-10-01,vivienda_precio_es,11.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2025-01-01,vivienda_precio_es,12.3,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2025-04-01,vivienda_precio_es,12.8,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2025-07-01,vivienda_precio_es,12.8,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2025-10-01,vivienda_precio_es,12.9,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2026-01-01,vivienda_precio_es,12.8,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z
+2026-04-01,vivienda_precio_es,12.1,% interanual,"Precio de la vivienda en España (índice armonizado HPI, tasa anual)",Eurostat,prc_hpi_q,2026-12-16T20:12:15Z

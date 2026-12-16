@@ -16,10 +16,13 @@ URL_BASE = "https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE"
 
 SERIES_INE = {
     "ipc_es": {
-        "clave": "IPC251856",  # "Nacional. Índice general. Variación anual."
+        # Serie enlazada "desde enero de 1961" (tabla 76134): sobrevive a los
+        # cambios de base. La anterior (IPC251856, base 2021) se cortó en dic-2025.
+        "clave": "IPC290750",  # "Nacional. Índice general. Variación anual."
         "descripcion": "Inflación en España (IPC general, tasa interanual)",
         "unidad": "% interanual",
         "rango": (-5.0, 25.0),
+        "max_dias": 100,
         "frecuencia": "M",
     },
 }

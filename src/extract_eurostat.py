@@ -21,6 +21,7 @@ SERIES_EUROSTAT = {
         "descripcion": "Tasa de paro en España (mensual, desestacionalizada)",
         "unidad": "% población activa",
         "rango": (0.0, 40.0),
+        "max_dias": 120,
     },
     "vivienda_precio_es": {
         "clave": "prc_hpi_q",
@@ -28,6 +29,7 @@ SERIES_EUROSTAT = {
         "descripcion": "Precio de la vivienda en España (índice armonizado HPI, tasa anual)",
         "unidad": "% interanual",
         "rango": (-30.0, 40.0),
+        "max_dias": 330,
     },
 }
 

@@ -1,237 +1,237 @@
 fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen,fecha_descarga
-2015-01-01,euribor_12m,0.298,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2015-02-01,euribor_12m,0.255,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2015-03-01,euribor_12m,0.212,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2015-04-01,euribor_12m,0.18,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2015-05-01,euribor_12m,0.165,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2015-06-01,euribor_12m,0.163,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2015-07-01,euribor_12m,0.167,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2015-08-01,euribor_12m,0.161,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2015-09-01,euribor_12m,0.154,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2015-10-01,euribor_12m,0.128,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2015-11-01,euribor_12m,0.079,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2015-12-01,euribor_12m,0.059,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2016-01-01,euribor_12m,0.042,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2016-02-01,euribor_12m,-0.008,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2016-03-01,euribor_12m,-0.012,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2016-04-01,euribor_12m,-0.01,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2016-05-01,euribor_12m,-0.013,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2016-06-01,euribor_12m,-0.028,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2016-07-01,euribor_12m,-0.056,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2016-08-01,euribor_12m,-0.048,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2016-09-01,euribor_12m,-0.057,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2016-10-01,euribor_12m,-0.069,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2016-11-01,euribor_12m,-0.074,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2016-12-01,euribor_12m,-0.08,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2017-01-01,euribor_12m,-0.095,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2017-02-01,euribor_12m,-0.106,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2017-03-01,euribor_12m,-0.11,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2017-04-01,euribor_12m,-0.119,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2017-05-01,euribor_12m,-0.127,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2017-06-01,euribor_12m,-0.149,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2017-07-01,euribor_12m,-0.154,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2017-08-01,euribor_12m,-0.156,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2017-09-01,euribor_12m,-0.168,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2017-10-01,euribor_12m,-0.18,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2017-11-01,euribor_12m,-0.189,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2017-12-01,euribor_12m,-0.19,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2018-01-01,euribor_12m,-0.189,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2018-02-01,euribor_12m,-0.191,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2018-03-01,euribor_12m,-0.191,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2018-04-01,euribor_12m,-0.19,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2018-05-01,euribor_12m,-0.188,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2018-06-01,euribor_12m,-0.181,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2018-07-01,euribor_12m,-0.18,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2018-08-01,euribor_12m,-0.169,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2018-09-01,euribor_12m,-0.166,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2018-10-01,euribor_12m,-0.154,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2018-11-01,euribor_12m,-0.147,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2018-12-01,euribor_12m,-0.129,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2019-01-01,euribor_12m,-0.116,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2019-02-01,euribor_12m,-0.108,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2019-03-01,euribor_12m,-0.109,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2019-04-01,euribor_12m,-0.112,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2019-05-01,euribor_12m,-0.134,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2019-06-01,euribor_12m,-0.19,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2019-07-01,euribor_12m,-0.283,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2019-08-01,euribor_12m,-0.356,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2019-09-01,euribor_12m,-0.339,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2019-10-01,euribor_12m,-0.304,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2019-11-01,euribor_12m,-0.272,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2019-12-01,euribor_12m,-0.261,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2020-01-01,euribor_12m,-0.253,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2020-02-01,euribor_12m,-0.288,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2020-03-01,euribor_12m,-0.266,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2020-04-01,euribor_12m,-0.108,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2020-05-01,euribor_12m,-0.081,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2020-06-01,euribor_12m,-0.147,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2020-07-01,euribor_12m,-0.279,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2020-08-01,euribor_12m,-0.359,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2020-09-01,euribor_12m,-0.415,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2020-10-01,euribor_12m,-0.466,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2020-11-01,euribor_12m,-0.481,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2020-12-01,euribor_12m,-0.497,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2021-01-01,euribor_12m,-0.505,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2021-02-01,euribor_12m,-0.501,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2021-03-01,euribor_12m,-0.487,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2021-04-01,euribor_12m,-0.484,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2021-05-01,euribor_12m,-0.481,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2021-06-01,euribor_12m,-0.484,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2021-07-01,euribor_12m,-0.491,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2021-08-01,euribor_12m,-0.498,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2021-09-01,euribor_12m,-0.492,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2021-10-01,euribor_12m,-0.477,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2021-11-01,euribor_12m,-0.487,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2021-12-01,euribor_12m,-0.502,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2022-01-01,euribor_12m,-0.477,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2022-02-01,euribor_12m,-0.335,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2022-03-01,euribor_12m,-0.237,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2022-04-01,euribor_12m,0.013,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2022-05-01,euribor_12m,0.287,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2022-06-01,euribor_12m,0.852,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2022-07-01,euribor_12m,0.992,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2022-08-01,euribor_12m,1.249,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2022-09-01,euribor_12m,2.233,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2022-10-01,euribor_12m,2.629,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2022-11-01,euribor_12m,2.828,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2022-12-01,euribor_12m,3.018,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2023-01-01,euribor_12m,3.337,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2023-02-01,euribor_12m,3.534,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2023-03-01,euribor_12m,3.647,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2023-04-01,euribor_12m,3.757,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2023-05-01,euribor_12m,3.862,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2023-06-01,euribor_12m,4.007,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2023-07-01,euribor_12m,4.149,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2023-08-01,euribor_12m,4.073,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2023-09-01,euribor_12m,4.149,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2023-10-01,euribor_12m,4.16,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2023-11-01,euribor_12m,4.022,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2023-12-01,euribor_12m,3.679,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2024-01-01,euribor_12m,3.609,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2024-02-01,euribor_12m,3.671,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2024-03-01,euribor_12m,3.718,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2024-04-01,euribor_12m,3.703,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2024-05-01,euribor_12m,3.68,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2024-06-01,euribor_12m,3.65,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2024-07-01,euribor_12m,3.526,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2024-08-01,euribor_12m,3.166,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2024-09-01,euribor_12m,2.936,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2024-10-01,euribor_12m,2.691,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2024-11-01,euribor_12m,2.506,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2024-12-01,euribor_12m,2.436,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2025-01-01,euribor_12m,2.525,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2025-02-01,euribor_12m,2.407,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2025-03-01,euribor_12m,2.398,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2025-04-01,euribor_12m,2.143,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2025-05-01,euribor_12m,2.081,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2025-06-01,euribor_12m,2.081,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2025-07-01,euribor_12m,2.079,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2025-08-01,euribor_12m,2.114,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2025-09-01,euribor_12m,2.172,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2025-10-01,euribor_12m,2.187,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2025-11-01,euribor_12m,2.217,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2025-12-01,euribor_12m,2.267,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2026-01-01,euribor_12m,2.245,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2026-02-01,euribor_12m,2.221,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2026-03-01,euribor_12m,2.565,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2026-04-01,euribor_12m,2.747,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2026-05-01,euribor_12m,2.804,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2026-06-01,euribor_12m,2.798,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2026-07-01,euribor_12m,2.855,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2026-08-01,euribor_12m,2.954,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2026-09-01,euribor_12m,3.247,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2026-10-01,euribor_12m,3.239,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2026-11-01,euribor_12m,3.314,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:06:17Z
-2015-01-01,deuda_pib_es,104.5,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2015-04-01,deuda_pib_es,103.8,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2015-07-01,deuda_pib_es,103.5,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2015-10-01,deuda_pib_es,102.5,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2016-01-01,deuda_pib_es,103.7,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2016-04-01,deuda_pib_es,103.6,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2016-07-01,deuda_pib_es,102.9,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2016-10-01,deuda_pib_es,102.0,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2017-01-01,deuda_pib_es,102.9,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2017-04-01,deuda_pib_es,102.6,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2017-07-01,deuda_pib_es,101.8,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2017-10-01,deuda_pib_es,101.2,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2018-01-01,deuda_pib_es,101.7,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2018-04-01,deuda_pib_es,101.1,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2018-07-01,deuda_pib_es,101.2,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2018-10-01,deuda_pib_es,99.8,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2019-01-01,deuda_pib_es,100.6,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2019-04-01,deuda_pib_es,100.6,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2019-07-01,deuda_pib_es,99.6,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2019-10-01,deuda_pib_es,97.7,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2020-01-01,deuda_pib_es,101.3,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2020-04-01,deuda_pib_es,112.6,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2020-07-01,deuda_pib_es,116.5,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2020-10-01,deuda_pib_es,119.3,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2021-01-01,deuda_pib_es,124.2,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2021-04-01,deuda_pib_es,121.2,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2021-07-01,deuda_pib_es,119.4,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2021-10-01,deuda_pib_es,115.7,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2022-01-01,deuda_pib_es,114.6,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2022-04-01,deuda_pib_es,112.9,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2022-07-01,deuda_pib_es,112.1,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2022-10-01,deuda_pib_es,109.3,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2023-01-01,deuda_pib_es,108.9,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2023-04-01,deuda_pib_es,108.8,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2023-07-01,deuda_pib_es,107.4,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2023-10-01,deuda_pib_es,105.3,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2024-01-01,deuda_pib_es,106.3,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2024-04-01,deuda_pib_es,105.1,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2024-07-01,deuda_pib_es,104.0,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2024-10-01,deuda_pib_es,101.4,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2025-01-01,deuda_pib_es,103.1,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2025-04-01,deuda_pib_es,103.2,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2025-07-01,deuda_pib_es,103.0,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2025-10-01,deuda_pib_es,100.5,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2026-01-01,deuda_pib_es,101.4,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2026-04-01,deuda_pib_es,101.4,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2026-07-01,deuda_pib_es,100.3,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:06:17Z
-2015-01-01,deficit_pib_es,-6.1,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2015-04-01,deficit_pib_es,-5.8,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2015-07-01,deficit_pib_es,-5.6,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2015-10-01,deficit_pib_es,-5.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2016-01-01,deficit_pib_es,-5.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2016-04-01,deficit_pib_es,-5.2,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2016-07-01,deficit_pib_es,-4.9,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2016-10-01,deficit_pib_es,-4.2,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2017-01-01,deficit_pib_es,-3.9,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2017-04-01,deficit_pib_es,-3.4,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2017-07-01,deficit_pib_es,-3.0,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2017-10-01,deficit_pib_es,-3.1,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2018-01-01,deficit_pib_es,-2.9,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2018-04-01,deficit_pib_es,-2.8,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2018-07-01,deficit_pib_es,-2.7,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2018-10-01,deficit_pib_es,-2.6,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2019-01-01,deficit_pib_es,-2.6,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2019-04-01,deficit_pib_es,-2.9,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2019-07-01,deficit_pib_es,-2.8,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2019-10-01,deficit_pib_es,-3.1,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2020-01-01,deficit_pib_es,-3.6,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2020-04-01,deficit_pib_es,-7.1,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2020-07-01,deficit_pib_es,-8.4,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2020-10-01,deficit_pib_es,-9.9,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2021-01-01,deficit_pib_es,-10.9,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2021-04-01,deficit_pib_es,-8.0,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2021-07-01,deficit_pib_es,-7.4,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2021-10-01,deficit_pib_es,-6.7,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2022-01-01,deficit_pib_es,-5.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2022-04-01,deficit_pib_es,-4.8,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2022-07-01,deficit_pib_es,-4.1,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2022-10-01,deficit_pib_es,-4.6,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2023-01-01,deficit_pib_es,-4.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2023-04-01,deficit_pib_es,-4.4,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2023-07-01,deficit_pib_es,-4.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2023-10-01,deficit_pib_es,-3.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2024-01-01,deficit_pib_es,-3.4,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2024-04-01,deficit_pib_es,-3.0,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2024-07-01,deficit_pib_es,-2.8,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2024-10-01,deficit_pib_es,-3.2,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2025-01-01,deficit_pib_es,-3.2,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2025-04-01,deficit_pib_es,-3.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2025-07-01,deficit_pib_es,-3.0,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2025-10-01,deficit_pib_es,-2.4,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2026-01-01,deficit_pib_es,-2.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
-2026-04-01,deficit_pib_es,-2.5,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:06:17Z
+2015-01-01,euribor_12m,0.298,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2015-02-01,euribor_12m,0.255,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2015-03-01,euribor_12m,0.212,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2015-04-01,euribor_12m,0.18,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2015-05-01,euribor_12m,0.165,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2015-06-01,euribor_12m,0.163,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2015-07-01,euribor_12m,0.167,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2015-08-01,euribor_12m,0.161,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2015-09-01,euribor_12m,0.154,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2015-10-01,euribor_12m,0.128,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2015-11-01,euribor_12m,0.079,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2015-12-01,euribor_12m,0.059,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2016-01-01,euribor_12m,0.042,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2016-02-01,euribor_12m,-0.008,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2016-03-01,euribor_12m,-0.012,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2016-04-01,euribor_12m,-0.01,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2016-05-01,euribor_12m,-0.013,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2016-06-01,euribor_12m,-0.028,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2016-07-01,euribor_12m,-0.056,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2016-08-01,euribor_12m,-0.048,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2016-09-01,euribor_12m,-0.057,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2016-10-01,euribor_12m,-0.069,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2016-11-01,euribor_12m,-0.074,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2016-12-01,euribor_12m,-0.08,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2017-01-01,euribor_12m,-0.095,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2017-02-01,euribor_12m,-0.106,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2017-03-01,euribor_12m,-0.11,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2017-04-01,euribor_12m,-0.119,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2017-05-01,euribor_12m,-0.127,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2017-06-01,euribor_12m,-0.149,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2017-07-01,euribor_12m,-0.154,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2017-08-01,euribor_12m,-0.156,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2017-09-01,euribor_12m,-0.168,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2017-10-01,euribor_12m,-0.18,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2017-11-01,euribor_12m,-0.189,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2017-12-01,euribor_12m,-0.19,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2018-01-01,euribor_12m,-0.189,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2018-02-01,euribor_12m,-0.191,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2018-03-01,euribor_12m,-0.191,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2018-04-01,euribor_12m,-0.19,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2018-05-01,euribor_12m,-0.188,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2018-06-01,euribor_12m,-0.181,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2018-07-01,euribor_12m,-0.18,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2018-08-01,euribor_12m,-0.169,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2018-09-01,euribor_12m,-0.166,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2018-10-01,euribor_12m,-0.154,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2018-11-01,euribor_12m,-0.147,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2018-12-01,euribor_12m,-0.129,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2019-01-01,euribor_12m,-0.116,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2019-02-01,euribor_12m,-0.108,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2019-03-01,euribor_12m,-0.109,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2019-04-01,euribor_12m,-0.112,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2019-05-01,euribor_12m,-0.134,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2019-06-01,euribor_12m,-0.19,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2019-07-01,euribor_12m,-0.283,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2019-08-01,euribor_12m,-0.356,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2019-09-01,euribor_12m,-0.339,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2019-10-01,euribor_12m,-0.304,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2019-11-01,euribor_12m,-0.272,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2019-12-01,euribor_12m,-0.261,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2020-01-01,euribor_12m,-0.253,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2020-02-01,euribor_12m,-0.288,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2020-03-01,euribor_12m,-0.266,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2020-04-01,euribor_12m,-0.108,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2020-05-01,euribor_12m,-0.081,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2020-06-01,euribor_12m,-0.147,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2020-07-01,euribor_12m,-0.279,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2020-08-01,euribor_12m,-0.359,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2020-09-01,euribor_12m,-0.415,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2020-10-01,euribor_12m,-0.466,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2020-11-01,euribor_12m,-0.481,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2020-12-01,euribor_12m,-0.497,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2021-01-01,euribor_12m,-0.505,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2021-02-01,euribor_12m,-0.501,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2021-03-01,euribor_12m,-0.487,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2021-04-01,euribor_12m,-0.484,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2021-05-01,euribor_12m,-0.481,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2021-06-01,euribor_12m,-0.484,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2021-07-01,euribor_12m,-0.491,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2021-08-01,euribor_12m,-0.498,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2021-09-01,euribor_12m,-0.492,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2021-10-01,euribor_12m,-0.477,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2021-11-01,euribor_12m,-0.487,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2021-12-01,euribor_12m,-0.502,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2022-01-01,euribor_12m,-0.477,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2022-02-01,euribor_12m,-0.335,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2022-03-01,euribor_12m,-0.237,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2022-04-01,euribor_12m,0.013,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2022-05-01,euribor_12m,0.287,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2022-06-01,euribor_12m,0.852,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2022-07-01,euribor_12m,0.992,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2022-08-01,euribor_12m,1.249,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2022-09-01,euribor_12m,2.233,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2022-10-01,euribor_12m,2.629,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2022-11-01,euribor_12m,2.828,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2022-12-01,euribor_12m,3.018,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2023-01-01,euribor_12m,3.337,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2023-02-01,euribor_12m,3.534,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2023-03-01,euribor_12m,3.647,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2023-04-01,euribor_12m,3.757,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2023-05-01,euribor_12m,3.862,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2023-06-01,euribor_12m,4.007,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2023-07-01,euribor_12m,4.149,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2023-08-01,euribor_12m,4.073,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2023-09-01,euribor_12m,4.149,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2023-10-01,euribor_12m,4.16,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2023-11-01,euribor_12m,4.022,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2023-12-01,euribor_12m,3.679,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2024-01-01,euribor_12m,3.609,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2024-02-01,euribor_12m,3.671,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2024-03-01,euribor_12m,3.718,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2024-04-01,euribor_12m,3.703,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2024-05-01,euribor_12m,3.68,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2024-06-01,euribor_12m,3.65,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2024-07-01,euribor_12m,3.526,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2024-08-01,euribor_12m,3.166,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2024-09-01,euribor_12m,2.936,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2024-10-01,euribor_12m,2.691,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2024-11-01,euribor_12m,2.506,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2024-12-01,euribor_12m,2.436,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2025-01-01,euribor_12m,2.525,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2025-02-01,euribor_12m,2.407,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2025-03-01,euribor_12m,2.398,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2025-04-01,euribor_12m,2.143,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2025-05-01,euribor_12m,2.081,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2025-06-01,euribor_12m,2.081,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2025-07-01,euribor_12m,2.079,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2025-08-01,euribor_12m,2.114,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2025-09-01,euribor_12m,2.172,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2025-10-01,euribor_12m,2.187,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2025-11-01,euribor_12m,2.217,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2025-12-01,euribor_12m,2.267,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2026-01-01,euribor_12m,2.245,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2026-02-01,euribor_12m,2.221,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2026-03-01,euribor_12m,2.565,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2026-04-01,euribor_12m,2.747,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2026-05-01,euribor_12m,2.804,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2026-06-01,euribor_12m,2.798,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2026-07-01,euribor_12m,2.855,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2026-08-01,euribor_12m,2.954,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2026-09-01,euribor_12m,3.247,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2026-10-01,euribor_12m,3.239,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2026-11-01,euribor_12m,3.314,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472,2026-12-16T20:12:14Z
+2015-01-01,deuda_pib_es,104.5,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2015-04-01,deuda_pib_es,103.8,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2015-07-01,deuda_pib_es,103.5,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2015-10-01,deuda_pib_es,102.5,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2016-01-01,deuda_pib_es,103.7,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2016-04-01,deuda_pib_es,103.6,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2016-07-01,deuda_pib_es,102.9,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2016-10-01,deuda_pib_es,102.0,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2017-01-01,deuda_pib_es,102.9,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2017-04-01,deuda_pib_es,102.6,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2017-07-01,deuda_pib_es,101.8,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2017-10-01,deuda_pib_es,101.2,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2018-01-01,deuda_pib_es,101.7,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2018-04-01,deuda_pib_es,101.1,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2018-07-01,deuda_pib_es,101.2,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2018-10-01,deuda_pib_es,99.8,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2019-01-01,deuda_pib_es,100.6,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2019-04-01,deuda_pib_es,100.6,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2019-07-01,deuda_pib_es,99.6,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2019-10-01,deuda_pib_es,97.7,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2020-01-01,deuda_pib_es,101.3,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2020-04-01,deuda_pib_es,112.6,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2020-07-01,deuda_pib_es,116.5,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2020-10-01,deuda_pib_es,119.3,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2021-01-01,deuda_pib_es,124.2,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2021-04-01,deuda_pib_es,121.2,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2021-07-01,deuda_pib_es,119.4,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2021-10-01,deuda_pib_es,115.7,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2022-01-01,deuda_pib_es,114.6,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2022-04-01,deuda_pib_es,112.9,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2022-07-01,deuda_pib_es,112.1,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2022-10-01,deuda_pib_es,109.3,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2023-01-01,deuda_pib_es,108.9,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2023-04-01,deuda_pib_es,108.8,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2023-07-01,deuda_pib_es,107.4,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2023-10-01,deuda_pib_es,105.3,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2024-01-01,deuda_pib_es,106.3,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2024-04-01,deuda_pib_es,105.1,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2024-07-01,deuda_pib_es,104.0,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2024-10-01,deuda_pib_es,101.4,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2025-01-01,deuda_pib_es,103.1,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2025-04-01,deuda_pib_es,103.2,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2025-07-01,deuda_pib_es,103.0,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2025-10-01,deuda_pib_es,100.5,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2026-01-01,deuda_pib_es,101.4,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2026-04-01,deuda_pib_es,101.4,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2026-07-01,deuda_pib_es,100.3,% del PIB,Deuda de las Administraciones Públicas según el PDE (% del PIB),Banco de España,DTNPDE2010_P0000P_PS_APU,2026-12-16T20:12:14Z
+2015-01-01,deficit_pib_es,-6.1,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2015-04-01,deficit_pib_es,-5.8,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2015-07-01,deficit_pib_es,-5.6,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2015-10-01,deficit_pib_es,-5.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2016-01-01,deficit_pib_es,-5.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2016-04-01,deficit_pib_es,-5.2,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2016-07-01,deficit_pib_es,-4.9,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2016-10-01,deficit_pib_es,-4.2,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2017-01-01,deficit_pib_es,-3.9,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2017-04-01,deficit_pib_es,-3.4,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2017-07-01,deficit_pib_es,-3.0,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2017-10-01,deficit_pib_es,-3.1,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2018-01-01,deficit_pib_es,-2.9,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2018-04-01,deficit_pib_es,-2.8,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2018-07-01,deficit_pib_es,-2.7,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2018-10-01,deficit_pib_es,-2.6,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2019-01-01,deficit_pib_es,-2.6,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2019-04-01,deficit_pib_es,-2.9,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2019-07-01,deficit_pib_es,-2.8,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2019-10-01,deficit_pib_es,-3.1,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2020-01-01,deficit_pib_es,-3.6,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2020-04-01,deficit_pib_es,-7.1,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2020-07-01,deficit_pib_es,-8.4,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2020-10-01,deficit_pib_es,-9.9,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2021-01-01,deficit_pib_es,-10.9,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2021-04-01,deficit_pib_es,-8.0,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2021-07-01,deficit_pib_es,-7.4,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2021-10-01,deficit_pib_es,-6.7,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2022-01-01,deficit_pib_es,-5.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2022-04-01,deficit_pib_es,-4.8,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2022-07-01,deficit_pib_es,-4.1,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2022-10-01,deficit_pib_es,-4.6,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2023-01-01,deficit_pib_es,-4.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2023-04-01,deficit_pib_es,-4.4,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2023-07-01,deficit_pib_es,-4.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2023-10-01,deficit_pib_es,-3.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2024-01-01,deficit_pib_es,-3.4,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2024-04-01,deficit_pib_es,-3.0,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2024-07-01,deficit_pib_es,-2.8,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2024-10-01,deficit_pib_es,-3.2,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2025-01-01,deficit_pib_es,-3.2,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2025-04-01,deficit_pib_es,-3.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2025-07-01,deficit_pib_es,-3.0,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2025-10-01,deficit_pib_es,-2.4,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2026-01-01,deficit_pib_es,-2.3,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z
+2026-04-01,deficit_pib_es,-2.5,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL,2026-12-16T20:12:14Z

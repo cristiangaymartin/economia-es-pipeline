@@ -18,18 +18,21 @@ SERIES_BCE = {
         "descripcion": "Tipo de interés de la facilidad de depósito del BCE (fila solo cuando cambia)",
         "unidad": "% anual",
         "rango": (-1.0, 10.0),
+        "max_dias": None,  # solo tiene fila cuando el BCE cambia el tipo
     },
     "eur_usd": {
         "clave": "EXR/D.USD.EUR.SP00.A",
         "descripcion": "Tipo de cambio de referencia del BCE: dólares por euro",
         "unidad": "USD por EUR",
         "rango": (0.5, 2.0),
+        "max_dias": 10,
     },
     "ipca_zona_euro": {
         "clave": "HICP/M.U2.N.000000.4D0.ANR",
         "descripcion": "Inflación de la zona euro (IPCA general, tasa interanual)",
         "unidad": "% interanual",
         "rango": (-5.0, 20.0),
+        "max_dias": 100,
     },
     # Rentabilidad del bono a 10 años "a efectos de convergencia" (media mensual).
     # La diferencia entre España y Alemania es la prima de riesgo.
@@ -38,12 +41,14 @@ SERIES_BCE = {
         "descripcion": "Rentabilidad del bono español a 10 años (media mensual)",
         "unidad": "% anual",
         "rango": (-1.0, 15.0),
+        "max_dias": 100,
     },
     "bono10_de": {
         "clave": "IRS/M.DE.L.L40.CI.0000.EUR.N.Z",
         "descripcion": "Rentabilidad del bono alemán a 10 años (media mensual)",
         "unidad": "% anual",
         "rango": (-2.0, 15.0),
+        "max_dias": 100,
     },
 }
 
