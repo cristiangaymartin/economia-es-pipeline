@@ -13,7 +13,9 @@ import pandas as pd
 
 import extract_bce
 import extract_bde
+import extract_bis
 import extract_eurostat
+import extract_fred
 import extract_ine
 from comun import AVISOS, CARPETA_PROCESSED, CARPETA_RAW, guardar
 
@@ -22,6 +24,8 @@ FUENTES = {
     "ine": extract_ine,
     "bde": extract_bde,
     "eurostat": extract_eurostat,
+    "bis": extract_bis,
+    "fred": extract_fred,
 }
 
 

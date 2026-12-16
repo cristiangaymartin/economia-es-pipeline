@@ -27,6 +27,27 @@ SERIES_BCE = {
         "rango": (0.5, 2.0),
         "max_dias": 10,
     },
+    "eur_gbp": {
+        "clave": "EXR/D.GBP.EUR.SP00.A",
+        "descripcion": "Tipo de cambio de referencia del BCE: libras por euro",
+        "unidad": "GBP por EUR",
+        "rango": (0.5, 1.5),
+        "max_dias": 10,
+    },
+    "eur_cny": {
+        "clave": "EXR/D.CNY.EUR.SP00.A",
+        "descripcion": "Tipo de cambio de referencia del BCE: yuanes por euro",
+        "unidad": "CNY por EUR",
+        "rango": (4.0, 12.0),
+        "max_dias": 10,
+    },
+    "eur_jpy": {
+        "clave": "EXR/D.JPY.EUR.SP00.A",
+        "descripcion": "Tipo de cambio de referencia del BCE: yenes por euro",
+        "unidad": "JPY por EUR",
+        "rango": (80.0, 300.0),
+        "max_dias": 10,
+    },
     "ipca_zona_euro": {
         "clave": "HICP/M.U2.N.000000.4D0.ANR",
         "descripcion": "Inflación de la zona euro (IPCA general, tasa interanual)",
