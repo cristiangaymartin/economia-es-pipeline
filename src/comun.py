@@ -7,7 +7,6 @@ todo lo demás (formato final, validación, guardado) se hace aquí, igual para 
 Así, si mañana cambiamos una regla de validación, se cambia en un solo sitio.
 """
 
-from datetime import datetime, timezone
 from pathlib import Path
 
 import pandas as pd
@@ -24,10 +23,12 @@ FECHA_INICIO = "2015-01-01"
 # al final y termina con error para que nos enteremos.
 AVISOS = []
 
-# Columnas del formato común, en este orden
+# Columnas del formato común, en este orden.
+# La fecha de descarga NO va aquí: si fuera en cada fila, el CSV cambiaría
+# entero cada día aunque los datos fueran iguales. Va en data/processed/metadata.json.
 COLUMNAS = [
     "fecha", "serie_id", "valor", "unidad", "descripcion",
-    "fuente", "clave_origen", "fecha_descarga",
+    "fuente", "clave_origen",
 ]
 
 
@@ -42,7 +43,6 @@ def construir_tabla(fechas, valores, serie_id: str, info: dict, fuente: str) -> 
     tabla["descripcion"] = info["descripcion"]
     tabla["fuente"] = fuente
     tabla["clave_origen"] = info["clave"]
-    tabla["fecha_descarga"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     # No borramos datos en silencio: si falta algún valor, lo avisamos.
     nulos = tabla["valor"].isna().sum()
@@ -54,8 +54,13 @@ def construir_tabla(fechas, valores, serie_id: str, info: dict, fuente: str) -> 
     return tabla[COLUMNAS].sort_values("fecha").reset_index(drop=True)
 
 
-def validar(tabla: pd.DataFrame, serie_id: str, rango: tuple) -> None:
-    """Comprueba que los datos tienen sentido. Si algo falla, lanza un error."""
+def validar(tabla: pd.DataFrame, serie_id: str, rango: tuple, dias_futuro: int = 0) -> None:
+    """
+    Comprueba que los datos tienen sentido. Si algo falla, lanza un error.
+    `dias_futuro`: cuántos días por delante de hoy se admiten. Normalmente 0,
+    pero algunas series publican cambios ya decididos que entran en vigor más
+    adelante (por ejemplo, un tipo del BCE que se aplica la semana siguiente).
+    """
     problemas = []
     if tabla.empty:
         problemas.append("no hay datos")
@@ -66,8 +71,9 @@ def validar(tabla: pd.DataFrame, serie_id: str, rango: tuple) -> None:
             problemas.append(f"{len(fuera)} valores fuera del rango {rango}")
         if tabla["fecha"].duplicated().any():
             problemas.append("hay fechas duplicadas")
-        if tabla["fecha"].max() > pd.Timestamp.now():
-            problemas.append("hay fechas en el futuro")
+        limite = pd.Timestamp.now() + pd.Timedelta(days=dias_futuro)
+        if tabla["fecha"].max() > limite:
+            problemas.append(f"hay fechas en el futuro (más allá de {dias_futuro} días)")
     if problemas:
         raise ValueError(f"{serie_id}: " + "; ".join(problemas))
 
@@ -109,7 +115,7 @@ def procesar_catalogo(catalogo: dict, descargar, fuente: str) -> pd.DataFrame:
         print(f"Descargando {serie_id} ({fuente}: {info['clave']})...")
         fechas, valores = descargar(info)
         tabla = construir_tabla(fechas, valores, serie_id, info, fuente)
-        validar(tabla, serie_id, info["rango"])
+        validar(tabla, serie_id, info["rango"], info.get("dias_futuro", 0))
         comprobar_frescura(tabla, serie_id, info.get("max_dias"))
         resumen(tabla, serie_id)
         tablas.append(tabla)

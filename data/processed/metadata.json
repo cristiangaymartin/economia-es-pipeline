@@ -1,0 +1,207 @@
+{
+  "ultima_ejecucion_utc": "2026-12-17T20:28:27Z",
+  "fuentes_con_error": {},
+  "avisos_frescura": [],
+  "series": {
+    "bce_tipo_deposito": {
+      "fuente": "BCE",
+      "descripcion": "Tipo de interés de la facilidad de depósito del BCE (fila solo cuando cambia)",
+      "unidad": "% anual",
+      "observaciones": 24,
+      "ultima_fecha": "2026-12-23",
+      "ultimo_valor": 2.75
+    },
+    "bono10_de": {
+      "fuente": "BCE",
+      "descripcion": "Rentabilidad del bono alemán a 10 años (media mensual)",
+      "unidad": "% anual",
+      "observaciones": 143,
+      "ultima_fecha": "2026-11-01",
+      "ultimo_valor": 3.293
+    },
+    "bono10_es": {
+      "fuente": "BCE",
+      "descripcion": "Rentabilidad del bono español a 10 años (media mensual)",
+      "unidad": "% anual",
+      "observaciones": 143,
+      "ultima_fecha": "2026-11-01",
+      "ultimo_valor": 3.888
+    },
+    "bono10_us": {
+      "fuente": "FRED",
+      "descripcion": "Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria)",
+      "unidad": "% anual",
+      "observaciones": 2989,
+      "ultima_fecha": "2026-12-15",
+      "ultimo_valor": 4.84
+    },
+    "brent": {
+      "fuente": "FRED",
+      "descripcion": "Precio del petróleo Brent (diario, fuente original: EIA)",
+      "unidad": "USD por barril",
+      "observaciones": 3036,
+      "ultima_fecha": "2026-12-15",
+      "ultimo_valor": 83.33
+    },
+    "deficit_pib_es": {
+      "fuente": "Banco de España",
+      "descripcion": "Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",
+      "unidad": "% del PIB",
+      "observaciones": 46,
+      "ultima_fecha": "2026-04-01",
+      "ultimo_valor": -2.5
+    },
+    "deuda_pib_es": {
+      "fuente": "Banco de España",
+      "descripcion": "Deuda de las Administraciones Públicas según el PDE (% del PIB)",
+      "unidad": "% del PIB",
+      "observaciones": 47,
+      "ultima_fecha": "2026-07-01",
+      "ultimo_valor": 100.3
+    },
+    "eur_cny": {
+      "fuente": "BCE",
+      "descripcion": "Tipo de cambio de referencia del BCE: yuanes por euro",
+      "unidad": "CNY por EUR",
+      "observaciones": 3063,
+      "ultima_fecha": "2026-12-17",
+      "ultimo_valor": 7.1818
+    },
+    "eur_gbp": {
+      "fuente": "BCE",
+      "descripcion": "Tipo de cambio de referencia del BCE: libras por euro",
+      "unidad": "GBP por EUR",
+      "observaciones": 3063,
+      "ultima_fecha": "2026-12-17",
+      "ultimo_valor": 0.83848
+    },
+    "eur_jpy": {
+      "fuente": "BCE",
+      "descripcion": "Tipo de cambio de referencia del BCE: yenes por euro",
+      "unidad": "JPY por EUR",
+      "observaciones": 3063,
+      "ultima_fecha": "2026-12-17",
+      "ultimo_valor": 172.65
+    },
+    "eur_usd": {
+      "fuente": "BCE",
+      "descripcion": "Tipo de cambio de referencia del BCE: dólares por euro",
+      "unidad": "USD por EUR",
+      "observaciones": 3063,
+      "ultima_fecha": "2026-12-17",
+      "ultimo_valor": 1.0711
+    },
+    "euribor_12m": {
+      "fuente": "Banco de España",
+      "descripcion": "Euríbor a un año (media mensual)",
+      "unidad": "% anual",
+      "observaciones": 143,
+      "ultima_fecha": "2026-11-01",
+      "ultimo_valor": 3.314
+    },
+    "ipc_cn": {
+      "fuente": "BIS",
+      "descripcion": "Inflación (China), IPC tasa interanual",
+      "unidad": "% interanual",
+      "observaciones": 142,
+      "ultima_fecha": "2026-10-01",
+      "ultimo_valor": 0.7
+    },
+    "ipc_es": {
+      "fuente": "INE",
+      "descripcion": "Inflación en España (IPC general, tasa interanual)",
+      "unidad": "% interanual",
+      "observaciones": 143,
+      "ultima_fecha": "2026-11-01",
+      "ultimo_valor": 4.0
+    },
+    "ipc_gb": {
+      "fuente": "BIS",
+      "descripcion": "Inflación (Reino Unido), IPC tasa interanual",
+      "unidad": "% interanual",
+      "observaciones": 142,
+      "ultima_fecha": "2026-10-01",
+      "ultimo_valor": 3.648069
+    },
+    "ipc_jp": {
+      "fuente": "BIS",
+      "descripcion": "Inflación (Japón), IPC tasa interanual",
+      "unidad": "% interanual",
+      "observaciones": 141,
+      "ultima_fecha": "2026-09-01",
+      "ultimo_valor": 2.097902
+    },
+    "ipc_us": {
+      "fuente": "BIS",
+      "descripcion": "Inflación (EE. UU.), IPC tasa interanual",
+      "unidad": "% interanual",
+      "observaciones": 140,
+      "ultima_fecha": "2026-09-01",
+      "ultimo_valor": 3.737685
+    },
+    "ipca_zona_euro": {
+      "fuente": "BCE",
+      "descripcion": "Inflación de la zona euro (IPCA general, tasa interanual)",
+      "unidad": "% interanual",
+      "observaciones": 143,
+      "ultima_fecha": "2026-11-01",
+      "ultimo_valor": 3.7
+    },
+    "paro_es": {
+      "fuente": "Eurostat",
+      "descripcion": "Tasa de paro en España (mensual, desestacionalizada)",
+      "unidad": "% población activa",
+      "observaciones": 142,
+      "ultima_fecha": "2026-10-01",
+      "ultimo_valor": 10.3
+    },
+    "paro_us": {
+      "fuente": "FRED",
+      "descripcion": "Tasa de paro en EE. UU. (mensual, desestacionalizada)",
+      "unidad": "% población activa",
+      "observaciones": 142,
+      "ultima_fecha": "2026-11-01",
+      "ultimo_valor": 4.0
+    },
+    "tipo_oficial_cn": {
+      "fuente": "BIS",
+      "descripcion": "Tipo de interés oficial del banco central (China), fin de mes",
+      "unidad": "% anual",
+      "observaciones": 143,
+      "ultima_fecha": "2026-11-01",
+      "ultimo_valor": 3.0
+    },
+    "tipo_oficial_gb": {
+      "fuente": "BIS",
+      "descripcion": "Tipo de interés oficial del banco central (Reino Unido), fin de mes",
+      "unidad": "% anual",
+      "observaciones": 143,
+      "ultima_fecha": "2026-11-01",
+      "ultimo_valor": 4.0
+    },
+    "tipo_oficial_jp": {
+      "fuente": "BIS",
+      "descripcion": "Tipo de interés oficial del banco central (Japón), fin de mes",
+      "unidad": "% anual",
+      "observaciones": 123,
+      "ultima_fecha": "2026-11-01",
+      "ultimo_valor": 1.25
+    },
+    "tipo_oficial_us": {
+      "fuente": "BIS",
+      "descripcion": "Tipo de interés oficial del banco central (EE. UU.), fin de mes",
+      "unidad": "% anual",
+      "observaciones": 143,
+      "ultima_fecha": "2026-11-01",
+      "ultimo_valor": 3.875
+    },
+    "vivienda_precio_es": {
+      "fuente": "Eurostat",
+      "descripcion": "Precio de la vivienda en España (índice armonizado HPI, tasa anual)",
+      "unidad": "% interanual",
+      "observaciones": 46,
+      "ultima_fecha": "2026-04-01",
+      "ultimo_valor": 12.1
+    }
+  }
+}

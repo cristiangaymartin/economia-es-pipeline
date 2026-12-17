@@ -19,6 +19,9 @@ SERIES_BCE = {
         "unidad": "% anual",
         "rango": (-1.0, 10.0),
         "max_dias": None,  # solo tiene fila cuando el BCE cambia el tipo
+        # El BCE publica el nuevo tipo el día de la decisión, con la fecha en que
+        # ENTRA EN VIGOR (unos días después). Esa fecha futura es correcta.
+        "dias_futuro": 45,
     },
     "eur_usd": {
         "clave": "EXR/D.USD.EUR.SP00.A",
