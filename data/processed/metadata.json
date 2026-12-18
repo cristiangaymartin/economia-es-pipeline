@@ -1,5 +1,5 @@
 {
-  "ultima_ejecucion_utc": "2026-12-17T20:40:13Z",
+  "ultima_ejecucion_utc": "2026-12-18T12:56:47Z",
   "fuentes_con_error": {},
   "avisos_frescura": [],
   "series": {
@@ -31,9 +31,9 @@
       "fuente": "FRED",
       "descripcion": "Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria)",
       "unidad": "% anual",
-      "observaciones": 2989,
-      "ultima_fecha": "2026-12-15",
-      "ultimo_valor": 4.84
+      "observaciones": 2990,
+      "ultima_fecha": "2026-12-16",
+      "ultimo_valor": 4.9
     },
     "brent": {
       "fuente": "FRED",
