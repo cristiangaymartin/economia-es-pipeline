@@ -1,5 +1,5 @@
 {
-  "ultima_ejecucion_utc": "2026-12-19T12:26:24Z",
+  "ultima_ejecucion_utc": "2026-12-20T12:33:14Z",
   "fuentes_con_error": {
     "bce": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=60)"
   },
