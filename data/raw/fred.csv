@@ -2990,6 +2990,7 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-15,bono10_us,4.84,% anual,Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria),FRED,DGS10
 2026-12-16,bono10_us,4.9,% anual,Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria),FRED,DGS10
 2026-12-17,bono10_us,4.99,% anual,Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria),FRED,DGS10
+2026-12-18,bono10_us,4.98,% anual,Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria),FRED,DGS10
 2015-01-01,paro_us,5.7,% población activa,"Tasa de paro en EE. UU. (mensual, desestacionalizada)",FRED,UNRATE
 2015-02-01,paro_us,5.5,% población activa,"Tasa de paro en EE. UU. (mensual, desestacionalizada)",FRED,UNRATE
 2015-03-01,paro_us,5.4,% población activa,"Tasa de paro en EE. UU. (mensual, desestacionalizada)",FRED,UNRATE
