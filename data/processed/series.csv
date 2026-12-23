@@ -3301,6 +3301,7 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-16,bono10_us,4.9,% anual,Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria),FRED,DGS10
 2026-12-17,bono10_us,4.99,% anual,Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria),FRED,DGS10
 2026-12-18,bono10_us,4.98,% anual,Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria),FRED,DGS10
+2026-12-21,bono10_us,5.02,% anual,Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria),FRED,DGS10
 2015-01-02,brent,55.38,USD por barril,"Precio del petróleo Brent (diario, fuente original: EIA)",FRED,DCOILBRENTEU
 2015-01-05,brent,51.08,USD por barril,"Precio del petróleo Brent (diario, fuente original: EIA)",FRED,DCOILBRENTEU
 2015-01-06,brent,50.12,USD por barril,"Precio del petróleo Brent (diario, fuente original: EIA)",FRED,DCOILBRENTEU
@@ -9495,6 +9496,7 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-17,eur_cny,7.1818,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
 2026-12-18,eur_cny,7.1757,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
 2026-12-21,eur_cny,7.1782,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
+2026-12-22,eur_cny,7.1692,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
 2015-01-02,eur_gbp,0.78,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
 2015-01-05,eur_gbp,0.7827,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
 2015-01-06,eur_gbp,0.7842,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
@@ -12560,6 +12562,7 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-17,eur_gbp,0.83848,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
 2026-12-18,eur_gbp,0.83648,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
 2026-12-21,eur_gbp,0.83743,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
+2026-12-22,eur_gbp,0.83609,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
 2015-01-02,eur_jpy,145.21,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
 2015-01-05,eur_jpy,143.0,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
 2015-01-06,eur_jpy,141.69,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
@@ -15625,6 +15628,7 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-17,eur_jpy,172.65,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
 2026-12-18,eur_jpy,172.87,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
 2026-12-21,eur_jpy,173.05,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
+2026-12-22,eur_jpy,172.84,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
 2015-01-02,eur_usd,1.2043,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
 2015-01-05,eur_usd,1.1915,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
 2015-01-06,eur_usd,1.1914,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
@@ -18690,6 +18694,7 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-17,eur_usd,1.0711,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
 2026-12-18,eur_usd,1.0704,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
 2026-12-21,eur_usd,1.0707,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
+2026-12-22,eur_usd,1.069,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
 2015-01-01,euribor_12m,0.298,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472
 2015-02-01,euribor_12m,0.255,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472
 2015-03-01,euribor_12m,0.212,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472
