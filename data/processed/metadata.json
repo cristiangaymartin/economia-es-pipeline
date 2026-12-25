@@ -1,5 +1,5 @@
 {
-  "ultima_ejecucion_utc": "2026-12-24T14:04:34Z",
+  "ultima_ejecucion_utc": "2026-12-25T14:01:42Z",
   "fuentes_con_error": {
     "bce": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=60)",
     "bis": "503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v1/data/WS_CBPOL/M.US/all?startPeriod=2015-01&format=csv"
