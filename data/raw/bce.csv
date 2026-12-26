@@ -3089,6 +3089,8 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-18,eur_usd,1.0704,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
 2026-12-21,eur_usd,1.0707,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
 2026-12-22,eur_usd,1.069,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
+2026-12-23,eur_usd,1.0678,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
+2026-12-24,eur_usd,1.0695,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
 2015-01-02,eur_gbp,0.78,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
 2015-01-05,eur_gbp,0.7827,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
 2015-01-06,eur_gbp,0.7842,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
@@ -6155,6 +6157,8 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-18,eur_gbp,0.83648,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
 2026-12-21,eur_gbp,0.83743,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
 2026-12-22,eur_gbp,0.83609,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
+2026-12-23,eur_gbp,0.8367,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
+2026-12-24,eur_gbp,0.83718,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
 2015-01-02,eur_cny,7.4759,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
 2015-01-05,eur_cny,7.4111,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
 2015-01-06,eur_cny,7.4022,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
@@ -9221,6 +9225,8 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-18,eur_cny,7.1757,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
 2026-12-21,eur_cny,7.1782,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
 2026-12-22,eur_cny,7.1692,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
+2026-12-23,eur_cny,7.1575,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
+2026-12-24,eur_cny,7.1433,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
 2015-01-02,eur_jpy,145.21,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
 2015-01-05,eur_jpy,143.0,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
 2015-01-06,eur_jpy,141.69,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
@@ -12287,6 +12293,8 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-18,eur_jpy,172.87,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
 2026-12-21,eur_jpy,173.05,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
 2026-12-22,eur_jpy,172.84,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
+2026-12-23,eur_jpy,172.73,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
+2026-12-24,eur_jpy,173.21,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
 2015-01-01,ipca_zona_euro,-0.6,% interanual,"Inflación de la zona euro (IPCA general, tasa interanual)",BCE,HICP/M.U2.N.000000.4D0.ANR
 2015-02-01,ipca_zona_euro,-0.3,% interanual,"Inflación de la zona euro (IPCA general, tasa interanual)",BCE,HICP/M.U2.N.000000.4D0.ANR
 2015-03-01,ipca_zona_euro,-0.1,% interanual,"Inflación de la zona euro (IPCA general, tasa interanual)",BCE,HICP/M.U2.N.000000.4D0.ANR

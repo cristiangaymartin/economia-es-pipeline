@@ -1,7 +1,6 @@
 {
-  "ultima_ejecucion_utc": "2026-12-25T14:01:42Z",
+  "ultima_ejecucion_utc": "2026-12-26T13:22:04Z",
   "fuentes_con_error": {
-    "bce": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=60)",
     "bis": "503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v1/data/WS_CBPOL/M.US/all?startPeriod=2015-01&format=csv"
   },
   "avisos_frescura": [],
@@ -66,33 +65,33 @@
       "fuente": "BCE",
       "descripcion": "Tipo de cambio de referencia del BCE: yuanes por euro",
       "unidad": "CNY por EUR",
-      "observaciones": 3066,
-      "ultima_fecha": "2026-12-22",
-      "ultimo_valor": 7.1692
+      "observaciones": 3068,
+      "ultima_fecha": "2026-12-24",
+      "ultimo_valor": 7.1433
     },
     "eur_gbp": {
       "fuente": "BCE",
       "descripcion": "Tipo de cambio de referencia del BCE: libras por euro",
       "unidad": "GBP por EUR",
-      "observaciones": 3066,
-      "ultima_fecha": "2026-12-22",
-      "ultimo_valor": 0.83609
+      "observaciones": 3068,
+      "ultima_fecha": "2026-12-24",
+      "ultimo_valor": 0.83718
     },
     "eur_jpy": {
       "fuente": "BCE",
       "descripcion": "Tipo de cambio de referencia del BCE: yenes por euro",
       "unidad": "JPY por EUR",
-      "observaciones": 3066,
-      "ultima_fecha": "2026-12-22",
-      "ultimo_valor": 172.84
+      "observaciones": 3068,
+      "ultima_fecha": "2026-12-24",
+      "ultimo_valor": 173.21
     },
     "eur_usd": {
       "fuente": "BCE",
       "descripcion": "Tipo de cambio de referencia del BCE: dólares por euro",
       "unidad": "USD por EUR",
-      "observaciones": 3066,
-      "ultima_fecha": "2026-12-22",
-      "ultimo_valor": 1.069
+      "observaciones": 3068,
+      "ultima_fecha": "2026-12-24",
+      "ultimo_valor": 1.0695
     },
     "euribor_12m": {
       "fuente": "Banco de España",
