@@ -1,5 +1,5 @@
 {
-  "ultima_ejecucion_utc": "2026-12-29T15:10:50Z",
+  "ultima_ejecucion_utc": "2026-12-30T14:29:47Z",
   "fuentes_con_error": {
     "bis": "503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v1/data/WS_CBPOL/M.US/all?startPeriod=2015-01&format=csv"
   },
@@ -33,8 +33,8 @@
       "fuente": "FRED",
       "descripcion": "Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria)",
       "unidad": "% anual",
-      "observaciones": 2996,
-      "ultima_fecha": "2026-12-24",
+      "observaciones": 2997,
+      "ultima_fecha": "2026-12-28",
       "ultimo_valor": 5.04
     },
     "brent": {
@@ -113,9 +113,9 @@
       "fuente": "INE",
       "descripcion": "Inflación en España (IPC general, tasa interanual)",
       "unidad": "% interanual",
-      "observaciones": 143,
-      "ultima_fecha": "2026-11-01",
-      "ultimo_valor": 4.0
+      "observaciones": 144,
+      "ultima_fecha": "2026-12-01",
+      "ultimo_valor": 3.5
     },
     "ipc_gb": {
       "fuente": "BIS",

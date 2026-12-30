@@ -142,3 +142,4 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-09-01,ipc_es,4.9,% interanual,"Inflación en España (IPC general, tasa interanual)",INE,IPC290750
 2026-10-01,ipc_es,4.9,% interanual,"Inflación en España (IPC general, tasa interanual)",INE,IPC290750
 2026-11-01,ipc_es,4.0,% interanual,"Inflación en España (IPC general, tasa interanual)",INE,IPC290750
+2026-12-01,ipc_es,3.5,% interanual,"Inflación en España (IPC general, tasa interanual)",INE,IPC290750
