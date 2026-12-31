@@ -3306,6 +3306,7 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-23,bono10_us,5.03,% anual,Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria),FRED,DGS10
 2026-12-24,bono10_us,5.04,% anual,Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria),FRED,DGS10
 2026-12-28,bono10_us,5.04,% anual,Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria),FRED,DGS10
+2026-12-29,bono10_us,5.07,% anual,Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria),FRED,DGS10
 2015-01-02,brent,55.38,USD por barril,"Precio del petróleo Brent (diario, fuente original: EIA)",FRED,DCOILBRENTEU
 2015-01-05,brent,51.08,USD por barril,"Precio del petróleo Brent (diario, fuente original: EIA)",FRED,DCOILBRENTEU
 2015-01-06,brent,50.12,USD por barril,"Precio del petróleo Brent (diario, fuente original: EIA)",FRED,DCOILBRENTEU
@@ -6347,6 +6348,9 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-18,brent,90.39,USD por barril,"Precio del petróleo Brent (diario, fuente original: EIA)",FRED,DCOILBRENTEU
 2026-12-21,brent,92.01,USD por barril,"Precio del petróleo Brent (diario, fuente original: EIA)",FRED,DCOILBRENTEU
 2026-12-22,brent,93.05,USD por barril,"Precio del petróleo Brent (diario, fuente original: EIA)",FRED,DCOILBRENTEU
+2026-12-23,brent,90.23,USD por barril,"Precio del petróleo Brent (diario, fuente original: EIA)",FRED,DCOILBRENTEU
+2026-12-24,brent,90.11,USD por barril,"Precio del petróleo Brent (diario, fuente original: EIA)",FRED,DCOILBRENTEU
+2026-12-29,brent,88.09,USD por barril,"Precio del petróleo Brent (diario, fuente original: EIA)",FRED,DCOILBRENTEU
 2015-01-01,deficit_pib_es,-6.1,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL
 2015-04-01,deficit_pib_es,-5.8,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL
 2015-07-01,deficit_pib_es,-5.6,% del PIB,"Déficit de las AAPP, acumulado 4 trimestres (% del PIB)",Banco de España,DTNSEC2010_S0000P_APU_SUMAMOVIL
@@ -9510,6 +9514,7 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-24,eur_cny,7.1433,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
 2026-12-28,eur_cny,7.1355,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
 2026-12-29,eur_cny,7.1143,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
+2026-12-30,eur_cny,7.0598,CNY por EUR,Tipo de cambio de referencia del BCE: yuanes por euro,BCE,EXR/D.CNY.EUR.SP00.A
 2015-01-02,eur_gbp,0.78,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
 2015-01-05,eur_gbp,0.7827,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
 2015-01-06,eur_gbp,0.7842,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
@@ -12580,6 +12585,7 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-24,eur_gbp,0.83718,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
 2026-12-28,eur_gbp,0.83538,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
 2026-12-29,eur_gbp,0.83415,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
+2026-12-30,eur_gbp,0.83448,GBP por EUR,Tipo de cambio de referencia del BCE: libras por euro,BCE,EXR/D.GBP.EUR.SP00.A
 2015-01-02,eur_jpy,145.21,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
 2015-01-05,eur_jpy,143.0,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
 2015-01-06,eur_jpy,141.69,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
@@ -15650,6 +15656,7 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-24,eur_jpy,173.21,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
 2026-12-28,eur_jpy,173.58,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
 2026-12-29,eur_jpy,173.57,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
+2026-12-30,eur_jpy,172.23,JPY por EUR,Tipo de cambio de referencia del BCE: yenes por euro,BCE,EXR/D.JPY.EUR.SP00.A
 2015-01-02,eur_usd,1.2043,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
 2015-01-05,eur_usd,1.1915,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
 2015-01-06,eur_usd,1.1914,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
@@ -18720,6 +18727,7 @@ fecha,serie_id,valor,unidad,descripcion,fuente,clave_origen
 2026-12-24,eur_usd,1.0695,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
 2026-12-28,eur_usd,1.0677,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
 2026-12-29,eur_usd,1.0662,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
+2026-12-30,eur_usd,1.0597,USD por EUR,Tipo de cambio de referencia del BCE: dólares por euro,BCE,EXR/D.USD.EUR.SP00.A
 2015-01-01,euribor_12m,0.298,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472
 2015-02-01,euribor_12m,0.255,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472
 2015-03-01,euribor_12m,0.212,% anual,Euríbor a un año (media mensual),Banco de España,D_1NBAF472
