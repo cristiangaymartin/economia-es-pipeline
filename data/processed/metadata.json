@@ -1,5 +1,5 @@
 {
-  "ultima_ejecucion_utc": "2026-12-31T14:42:01Z",
+  "ultima_ejecucion_utc": "2027-01-01T15:05:33Z",
   "fuentes_con_error": {
     "bis": "503 Server Error: Service Unavailable for url: https://stats.bis.org/api/v1/data/WS_CBPOL/M.US/all?startPeriod=2015-01&format=csv"
   },
@@ -33,9 +33,9 @@
       "fuente": "FRED",
       "descripcion": "Rentabilidad del bono del Tesoro de EE. UU. a 10 años (diaria)",
       "unidad": "% anual",
-      "observaciones": 2998,
-      "ultima_fecha": "2026-12-29",
-      "ultimo_valor": 5.07
+      "observaciones": 2999,
+      "ultima_fecha": "2026-12-30",
+      "ultimo_valor": 5.06
     },
     "brent": {
       "fuente": "FRED",
@@ -65,33 +65,33 @@
       "fuente": "BCE",
       "descripcion": "Tipo de cambio de referencia del BCE: yuanes por euro",
       "unidad": "CNY por EUR",
-      "observaciones": 3071,
-      "ultima_fecha": "2026-12-30",
-      "ultimo_valor": 7.0598
+      "observaciones": 3072,
+      "ultima_fecha": "2026-12-31",
+      "ultimo_valor": 7.0565
     },
     "eur_gbp": {
       "fuente": "BCE",
       "descripcion": "Tipo de cambio de referencia del BCE: libras por euro",
       "unidad": "GBP por EUR",
-      "observaciones": 3071,
-      "ultima_fecha": "2026-12-30",
-      "ultimo_valor": 0.83448
+      "observaciones": 3072,
+      "ultima_fecha": "2026-12-31",
+      "ultimo_valor": 0.833
     },
     "eur_jpy": {
       "fuente": "BCE",
       "descripcion": "Tipo de cambio de referencia del BCE: yenes por euro",
       "unidad": "JPY por EUR",
-      "observaciones": 3071,
-      "ultima_fecha": "2026-12-30",
-      "ultimo_valor": 172.23
+      "observaciones": 3072,
+      "ultima_fecha": "2026-12-31",
+      "ultimo_valor": 172.11
     },
     "eur_usd": {
       "fuente": "BCE",
       "descripcion": "Tipo de cambio de referencia del BCE: dólares por euro",
       "unidad": "USD por EUR",
-      "observaciones": 3071,
-      "ultima_fecha": "2026-12-30",
-      "ultimo_valor": 1.0597
+      "observaciones": 3072,
+      "ultima_fecha": "2026-12-31",
+      "ultimo_valor": 1.0585
     },
     "euribor_12m": {
       "fuente": "Banco de España",
